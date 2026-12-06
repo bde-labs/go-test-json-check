@@ -1,0 +1,4 @@
+{"Action":"start","Time":"2026-01-02T03:04:05.1Z","Package":"example"}
+{"Action":"run","Package":"example","Test":"TestAdd"}
+{"Action":"output","Package":"example","Test":"TestAdd","Output":"ok\n","OutputType":"frame"}
+{"Action":"pass","Package":"example","Test":"TestAdd","Elapsed":0.01}

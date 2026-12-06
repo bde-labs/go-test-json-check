@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "go-test-json-check"
+version = "0.1.0"
+description = "Check one saved Go test JSON stream for test2json event rules."
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["go", "test", "json", "test2json", "events", "cli"]
+
+[project.scripts]
+go-test-json-check = "go_test_json_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/go-test-json-check"
+Issues = "https://github.com/bde-labs/go-test-json-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["go_test_json_check*"]

@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+set -eu
+cd "$(dirname "$0")"
+export PYTHONDONTWRITEBYTECODE=1
+python3 -B -m unittest discover -s tests -t .
+[ "$(python3 -B -m go_test_json_check samples/clean.json)" = 'ok' ]
+status=0
+output=$(python3 -B -m go_test_json_check samples/bad.json) || status=$?
+[ "$status" -eq 1 ] && [ "$output" = 'fail: line 1: action-unknown' ]
+status=0
+output=$(python3 -B -m go_test_json_check samples/missing.json 2>&1) || status=$?
+[ "$status" -eq 2 ] && [ "$output" = 'not-found' ]
+if find . \( -type d -name __pycache__ -o -type f -name '*.pyc' \) -print | grep -q .; then
+    printf '%s\n' 'Python bytecode artifacts remain' >&2
+    exit 1
+fi
