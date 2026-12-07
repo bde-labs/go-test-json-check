@@ -15,6 +15,7 @@ go-test-json-check = "go_test_json_check.cli:main"
 
 [project.urls]
 Homepage = "https://github.com/bde-labs/go-test-json-check"
+Repository = "https://github.com/bde-labs/go-test-json-check"
 Issues = "https://github.com/bde-labs/go-test-json-check/issues"
 
 [tool.setuptools.packages.find]
