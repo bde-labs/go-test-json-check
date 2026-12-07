@@ -1,3 +1,5 @@
+# go-test-json-check
+
 Check one saved Go test JSON stream for test2json event rules.
 
 ![Checks](https://github.com/bde-labs/go-test-json-check/actions/workflows/checks.yml/badge.svg) ![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue) ![Zero dependencies](https://img.shields.io/badge/dependencies-zero-brightgreen) ![MIT](https://img.shields.io/badge/license-MIT-blue)
